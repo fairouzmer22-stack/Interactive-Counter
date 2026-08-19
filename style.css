@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e58846, #ef3dd7);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.counter-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.counter-card h1 {
+    margin-bottom: 20px;
+    color: #f41777;
+}
+
+#count {
+    font-size: 4rem;
+    color: #21de41;
+    margin-bottom: 25px;
+    transition: transform 0.2s ease;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#plus {
+    background-color: #13cd57;
+    color: white;
+}
+
+#plus:hover {
+    background-color: #147437;
+}
+
+#minus {
+    background-color: #f44444;
+    color: white;
+}
+
+#minus:hover {
+    background-color: #dc2626;
+}
+
+#reset {
+    background-color: #4b50e4;
+    color: white;
+}
+
+#reset:hover {
+    background-color: #34435a;
+}
+
+#message {
+    margin-top: 20px;
+    color: #555;
+    font-weight: bold;
+}
